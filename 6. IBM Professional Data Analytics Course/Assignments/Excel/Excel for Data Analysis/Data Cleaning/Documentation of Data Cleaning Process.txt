@@ -1,0 +1,7 @@
+Data Cleaning Process
+- Removed Empty Rows
+- Removed Duplicates from Equipment Class + Equipment Count using remove duplicate feature
+- Spelling Check
+- Removed double spaces with "Find and Replace" and whitespaces with TRIM Function
+- Combined separated department names with Flash Fill feature
+- Checked Data Types are consistent

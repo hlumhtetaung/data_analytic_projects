@@ -1,0 +1,4 @@
+Basic Data Analysis in Excel
+- Formatted the spreadsheet as a table
+- Calculated Sum, Average, Min, Max, Count values of Equipment Count in the dataset
+- Utilize Pivot tables to analyze data

@@ -1,0 +1,22 @@
+Data is already cleaned
+
+Business Question 1: The company wants to see the quantity sold by each car dealership id.
+
+- Created Pivot Table with Dealer ID and Sum of quantity sold
+- Sorted the Pivot table in ascending order
+- Inserted Bar chart for better comparison insight between different dealers
+
+Business Question 2: The company wants to know the Profit by Date and Model of the cars.
+
+- Created Pivot table with Date and profit for each models
+- Inserted Line chart to better visualize the trend throughout the dates
+
+Business Question 3: The company wants to see Profit by Year and Dealer ID.
+
+- Created yearly pivot table with profit and dealer id
+- Inserted column chart to show the yearly profit of each dealers
+
+Business Question 4: Profit of Hudson Models by Dealer ID
+
+- Created pivot table and filtered to only show Hudson models
+- Created line chart to show the trend of each dealer
